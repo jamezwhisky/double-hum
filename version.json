@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "released": "2026-12-06",
+  "downloadUrl": "https://jamezwhisky.github.io/double-hum/#install",
+  "notesTh": "เวอร์ชัน 1.0.0 เปิดตัว: 53 แอมป์, 27 เสียงแตก 4x OS, 3 Wah (MIDI CC 11), 40 พรีเซต (400 Scene), คลัง IR 100 ช่อง, จูนเนอร์ FFT-YIN",
+  "notesEn": "Initial v1.0.0 release: 53 Amps, 27 4x-OS Drives, 3 Wahs (MIDI CC 11), 40 Presets (400 Scenes), 100 IR Slots, FFT-YIN Tuner."
+}

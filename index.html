@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Double Hum — Free Guitar &amp; Bass Multi-FX Workstation (Standalone + VST3)</title>
+  <meta name="description" content="Double Hum v1.0.0 — ซอฟต์แวร์จำลองแอมป์และมัลติเอฟเฟกต์กีตาร์/เบส ฟรี 100% (Standalone + VST3 บน Windows 64-bit) 53 แอมป์, 27 เสียงแตก, 3 Wah, 40 พรีเซต 400 Scene, คลัง IR 100 ช่อง, รองรับ ASIO และ MIDI Expression Pedal" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+
+  <!-- Open Graph / Facebook Rich Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jamezwhisky.github.io/double-hum/" />
+  <meta property="og:title" content="Double Hum v1.0 — แอมป์ &amp; มัลติเอฟเฟกต์กีตาร์/เบส ฟรี! (Standalone + VST3)" />
+  <meta property="og:description" content="53 แอมป์ • 27 เสียงแตก 4x OS • 3 Wah • 40 พรีเซตสากล/ไทย (400 Scene) • Parallel Split A/B • คลัง IR 100 ช่อง • จูนเนอร์ FFT-YIN • 3 ธีมสี + เมนูภาษาไทย" />
+  <meta property="og:image" content="https://jamezwhisky.github.io/double-hum/assets/shots/00_FB_COVER_Banner_1920x1008.png" />
+  <meta property="og:image:width" content="1920" />
+  <meta property="og:image:height" content="1008" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="assets/logo.png" alt="Double Hum Logo" />
+        <span class="brand-name">Double Hum</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features" data-i18n="nav_features">ฟีเจอร์เด่น</a>
+        <a href="#gallery" data-i18n="nav_gallery">ภาพหน้าจอ</a>
+        <a href="#install" data-i18n="nav_install">วิธีติดตั้ง &amp; คีย์ลัด</a>
+        <a href="#donate" data-i18n="nav_donate">สนับสนุนค่าโซดา</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="langBtn" class="btn btn-ghost" type="button">EN</button>
+        <button id="navDonateBtn" class="btn btn-ghost" type="button" data-i18n="btn_soda">สนับสนุนค่าโซดา</button>
+        <a id="navDownloadBtn" href="#install" class="btn btn-primary" data-i18n="btn_download_short">ดาวน์โหลดฟรี</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow" data-i18n="hero_eyebrow">v1.0.0 RELEASE • WINDOWS 64-BIT • FREE / DONATIONWARE</div>
+        <h1 data-i18n="hero_title">Double Hum — แอมป์ &amp; มัลติเอฟเฟกต์กีตาร์/เบส ฟรี 100%</h1>
+        <p class="hero-sub" data-i18n="hero_sub">
+          เวิร์กสเตชันจำลองแอมป์และเอฟเฟกต์ครบจบในตัวเดียว (Standalone + VST3) แตกไฟล์แล้วเปิดเล่นได้เลย ไม่ต้องลงปลั๊กอินเสริม ไม่มีวันหมดอายุ ไม่มีเสียงรบกวนตัดสัญญาณ
+        </p>
+
+        <div class="hero-cta">
+          <a id="heroDownloadBtn" href="#" class="btn btn-primary btn-lg" data-i18n="btn_download_main">ดาวน์โหลด Double Hum v1.0.0 (12.90 MB)</a>
+          <a id="mirrorBtn" href="#" class="btn btn-ghost btn-lg" style="display:none;" target="_blank" rel="noopener" data-i18n="btn_mirror">ลิงก์สำรอง (Mirror)</a>
+          <button id="heroDonateBtn" class="btn btn-ghost btn-lg" type="button" data-i18n="btn_soda_lg">สนับสนุนค่าโซดา (QR)</button>
+        </div>
+
+        <div class="meta-line">
+          <span id="platformMeta">Windows 10 / 11 (64-bit) • Standalone + VST3</span>
+          <span>•</span>
+          <button id="copyShaBtn" class="sha-chip" type="button" title="Click to copy SHA-256">
+            <span>SHA-256:</span>
+            <span id="shaShort">D502FA85...190C372F</span>
+          </button>
+        </div>
+
+        <div class="hero-shot" data-lightbox="assets/shots/01_FB_HERO_3Themes_Showcase.png" data-cap="Double Hum v1.0 — 3 Themes (Ivory &amp; Sand / Forest &amp; Brass / Obsidian Dark)">
+          <img src="assets/shots/01_FB_HERO_3Themes_Showcase.png" alt="Double Hum 3 Themes Showcase" />
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card"><div class="stat-num">53</div><div class="stat-lbl" data-i18n="st_amps">หัวแอมป์กีตาร์/เบส</div></div>
+          <div class="stat-card"><div class="stat-num">27</div><div class="stat-lbl" data-i18n="st_drives">ก้อนเสียงแตก 4x OS</div></div>
+          <div class="stat-card"><div class="stat-num">400</div><div class="stat-lbl" data-i18n="st_scenes">โทนพร้อมเล่น (40×10)</div></div>
+          <div class="stat-card"><div class="stat-num">100</div><div class="stat-lbl" data-i18n="st_irs">ช่องคลัง Custom IR</div></div>
+          <div class="stat-card"><div class="stat-num">3</div><div class="stat-lbl" data-i18n="st_wah">Wah + MIDI CC 11</div></div>
+          <div class="stat-card"><div class="stat-num">Free</div><div class="stat-lbl" data-i18n="st_free">ใช้งานฟรีตลอดชีพ</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">CLEAN-ROOM STUDIO DSP</div>
+          <h2 data-i18n="feat_heading">ครบทุกเครื่องมือสำหรับซ้อม อัดเสียง และเล่นสด</h2>
+          <p data-i18n="feat_sub">ออกแบบและพัฒนา DSP เองทั้งหมด พร้อมลูกบิดเฉพาะรุ่น เสียงพุ่ง ไดนามิกตอบสนองน้ำหนักมือ</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feat-card">
+            <span class="feat-tag">53 AMPS • 27 DRIVES</span>
+            <h3 data-i18n="f1_t">หัวแอมป์ 53 รุ่น &amp; เสียงแตก 4x OS</h3>
+            <p data-i18n="f1_d">ครอบคลุมตั้งแต่คลีนใส บลูส์ ครันช์ Brit 800 '81 ไปจนถึงไฮเกนเมทัล เจ็นต์ และแอมป์เบส 10 รุ่น พร้อม 27 ก้อนโอเวอร์ไดรฟ์/ฟัซ (รวม Golden Horseman และ PG-Fourteen FET Drive)</p>
+          </article>
+          <article class="feat-card">
+            <span class="feat-tag">40 PRESETS × 10 SCENES</span>
+            <h3 data-i18n="f2_t">40 พรีเซตสากล/ไทย • 400 Scene</h3>
+            <p data-i18n="f2_d">20 พรีเซตแนวสากล + 20 พรีเซตแนวร็อก/ป็อปไทย แต่ละพรีเซตแบ่ง 10 Scene (S1–S10) ตามอารมณ์เพลง สลับท่อนคลีน ริฟฟ์ โซโล่ และ Wah ได้ทันทีไร้รอยต่อ</p>
+          </article>
+          <article class="feat-card">
+            <span class="feat-tag">PARALLEL A/B • 100 IR BANK</span>
+            <h3 data-i18n="f3_t">Parallel Split A/B &amp; คลัง IR 100 ช่อง</h3>
+            <p data-i18n="f3_d">วางบล็อกอิสระ 12 ช่อง แยกสายขนานมิกซ์แอมป์คู่หรือตู้ลำโพงคู่ L/R ได้ มี 24 ตู้ลำโพง + 14 ไมค์สตูดิโอ (มิกซ์ 2 ไมค์/กลับเฟส) และโหลดไฟล์ .wav IR เก็บได้ถึง 100 ช่อง</p>
+          </article>
+          <article class="feat-card">
+            <span class="feat-tag">WAH • MIDI • EXPRESSION</span>
+            <h3 data-i18n="f4_t">3 ก้อน Wah + คุม MIDI / คีย์บอร์ด</h3>
+            <p data-i18n="f4_d">Cry-Vintage 95, Clyde McCoy 67 และ Bad-Horsie Modern รองรับแป้น MIDI Expression Pedal ต่อเนื่อง (CC 0–127), Auto-Engage, กลับด้าน Heel/Toe และโหมด Auto-Rock</p>
+          </article>
+          <article class="feat-card">
+            <span class="feat-tag">EQ • GATE • MODULATION</span>
+            <h3 data-i18n="f5_t">6 Boutique EQ, 3 Gate &amp; Mod สเตอริโอ</h3>
+            <p data-i18n="f5_d">มีทั้ง 7-Band EQ และ 5 Tone Stack แบบแอมป์/ก้อนบูติก, Dual Envelope Gate (DI Sidechain) ที่ตัดเสียงจี่เงียบสนิทไม่กินหางเสียง พร้อม Chorus / Through-Zero Flanger / 3D Rotary</p>
+          </article>
+          <article class="feat-card">
+            <span class="feat-tag">FFT-YIN TUNER • 3 THEMES</span>
+            <h3 data-i18n="f6_t">จูนเนอร์แม่นยำ + 3 ธีม &amp; ภาษาไทย</h3>
+            <p data-i18n="f6_d">จูนเนอร์ 4096-pt FFT-YIN แม่นยำ +/-0.07 cents พร้อมกราฟคลื่นความถี่สดและโหมด Drop สาย เปลี่ยนได้ 3 ธีมสี (Ivory, Obsidian, Forest &amp; Brass) สลับภาษา ไทย/อังกฤษ ได้ในคลิกเดียว</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">REAL SCREENSHOTS</div>
+          <h2 data-i18n="gal_heading">ภาพหน้าจอจริงจากโปรแกรม</h2>
+          <p data-i18n="gal_sub">คลิกที่รูปใดก็ได้เพื่อขยายดูรายละเอียดเต็มจอ</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot-item" data-lightbox="assets/shots/02_FB_ForestBrass_DualSplit.png" data-cap="Forest &amp; Brass — Parallel Split A/B Dual Cab">
+            <img src="assets/shots/02_FB_ForestBrass_DualSplit.png" alt="Forest and Brass Dual Split" loading="lazy" />
+            <figcaption class="shot-cap" data-i18n="g1">ธีม Forest &amp; Brass • ระบบ Parallel Split A/B แยกตู้ลำโพงคู่</figcaption>
+          </figure>
+          <figure class="shot-item" data-lightbox="assets/shots/03_FB_Ivory_ThaiUI_Brit800.png" data-cap="Ivory &amp; Sand — Thai UI &amp; Brit 800 '81">
+            <img src="assets/shots/03_FB_Ivory_ThaiUI_Brit800.png" alt="Ivory Thai Interface" loading="lazy" />
+            <figcaption class="shot-cap" data-i18n="g2">ธีม Ivory &amp; Sand • เมนูภาษาไทย 100% + แอมป์ Brit 800 '81</figcaption>
+          </figure>
+          <figure class="shot-item" data-lightbox="assets/shots/04_FB_Obsidian_Drives_EQ.png" data-cap="Obsidian Dark — PG-Fourteen FET Drive &amp; Boutique EQ">
+            <img src="assets/shots/04_FB_Obsidian_Drives_EQ.png" alt="Obsidian Dark PG-Fourteen" loading="lazy" />
+            <figcaption class="shot-cap" data-i18n="g3">ธีม Obsidian Dark • 27 ก้อนเสียงแตก 4x OS &amp; PG-Fourteen FET</figcaption>
+          </figure>
+          <figure class="shot-item" data-lightbox="assets/shots/05_FB_MIDI_Scenes_WahControl.png" data-cap="Options — Scenes S1-S10 &amp; MIDI Expression Pedal Control">
+            <img src="assets/shots/05_FB_MIDI_Scenes_WahControl.png" alt="Scenes and Wah MIDI Control" loading="lazy" />
+            <figcaption class="shot-cap" data-i18n="g4">หน้า Options → ควบคุม Scene S1–S10 &amp; Expression Pedal (CC 11)</figcaption>
+          </figure>
+          <figure class="shot-item" data-lightbox="assets/shots/06_FB_Precision_Tuner.png" data-cap="Precision FFT-YIN Tuner with Live Spectrum">
+            <img src="assets/shots/06_FB_Precision_Tuner.png" alt="Precision Tuner" loading="lazy" />
+            <figcaption class="shot-cap" data-i18n="g5">จูนเนอร์ความแม่นยำสูง พร้อมกราฟคลื่นความถี่สด &amp; โหมด Drop สาย</figcaption>
+          </figure>
+          <figure class="shot-item" data-lightbox="assets/shots/07_FB_Wah_Pedal_Inspector.png" data-cap="3 Wah Models &amp; Auto-Rock Sweep">
+            <img src="assets/shots/07_FB_Wah_Pedal_Inspector.png" alt="Wah Pedal Models" loading="lazy" />
+            <figcaption class="shot-cap" data-i18n="g6">ก้อน Wah 3 รุ่น พร้อม Auto-Rock Sweep และคุมผ่าน MIDI CC 11</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">QUICK START</div>
+          <h2 data-i18n="inst_heading">วิธีติดตั้ง &amp; คีย์ลัดเริ่มต้น</h2>
+          <p data-i18n="inst_sub">คอมไพล์แบบ Static Runtime ไม่ต้องติดตั้ง VC++ Redistributable เพิ่ม</p>
+        </div>
+
+        <div class="two-col">
+          <div class="panel">
+            <h3 data-i18n="inst_title">ติดตั้งง่ายใน 3 ขั้นตอน</h3>
+            <ol class="step-list">
+              <li>
+                <span class="step-num">1</span>
+                <div data-i18n="step1"><strong>Standalone (เล่นเดี่ยว):</strong> แตกไฟล์ <span class="code-pill">DoubleHum_v1.0.0_Win64.zip</span> แล้วดับเบิลคลิก <span class="code-pill">Double Hum.exe</span> ได้ทันที</div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div data-i18n="step2"><strong>VST3 Plugin (ใน DAW):</strong> คัดลอกทั้งโฟลเดอร์ <span class="code-pill">Double Hum.vst3</span> ไปวางที่ <span class="code-pill">C:\Program Files\Common Files\VST3\</span> แล้วกด Rescan ใน DAW</div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div data-i18n="step3"><strong>ตั้งค่าเสียง:</strong> กดปุ่ม <span class="code-pill">AUDIO / ASIO</span> มุมขวาบน เลือกไดรเวอร์ ASIO ของ Audio Interface (หรือ Windows Audio WASAPI)</div>
+              </li>
+            </ol>
+
+            <div class="alert-box" data-i18n="smartscreen_note">
+              <strong>หาก Windows ขึ้นจอฟ้า SmartScreen ("Windows protected your PC"):</strong> เนื่องจากเป็นแอปอิสระแจกฟรีที่ยังไม่ได้ซื้อใบรับรอง Code Signing เชิงพาณิชย์ ให้กด <strong>More info → Run anyway</strong> และสามารถเช็กค่า SHA-256 ด้านบนเพื่อยืนยันความถูกต้องของไฟล์ได้ครับ
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 data-i18n="keys_title">คีย์ลัด &amp; MIDI เริ่มต้น</h3>
+            <table class="keys-table">
+              <tr><td data-i18n="k_s1">เปลี่ยน Scene S1 – S9</td><td>1 – 9</td></tr>
+              <tr><td data-i18n="k_s10">เปลี่ยน Scene S10</td><td>0</td></tr>
+              <tr><td data-i18n="k_pn">Scene ก่อนหน้า / ถัดไป</td><td>[  /  ]</td></tr>
+              <tr><td data-i18n="k_tap">Tap Tempo (BPM)</td><td>T</td></tr>
+              <tr><td data-i18n="k_expr">Expression Pedal (Wah)</td><td>MIDI CC 11</td></tr>
+              <tr><td data-i18n="k_wt">เปิด / ปิด Wah</td><td>W</td></tr>
+              <tr><td data-i18n="k_ws">เหยียบขึ้น / ถอนลง</td><td>UP / DOWN</td></tr>
+              <tr><td data-i18n="k_wr">Auto-Rock Sweep</td><td>R</td></tr>
+            </table>
+            <p style="margin-top:14px; font-size:12.5px; color:var(--sand);" data-i18n="keys_hint">
+              ปรับเปลี่ยนปุ่มและกด Learn MIDI CC / Note / PC ทั้งหมดได้ในหน้า Options → ควบคุม Scene &amp; Wah
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="donate" class="section">
+      <div class="container">
+        <div class="donate-band">
+          <div>
+            <div class="eyebrow" data-i18n="don_eyebrow">100% FREE • OPTIONAL DONATIONWARE</div>
+            <h2 style="font-family:'DHDisplayTH',serif; font-size:30px; margin-bottom:10px;" data-i18n="don_title">ถูกใจ Double Hum? สนับสนุนค่าโซดาให้นักพัฒนาได้ครับ</h2>
+            <p style="color:var(--sand); font-size:15px; margin-bottom:18px;" data-i18n="don_desc">
+              โปรแกรมนี้แจกให้ใช้งานฟรีเต็มรูปแบบ ไม่มีล็อกฟีเจอร์ ไม่มีวันหมดอายุ หากช่วยให้ซ้อมหรือทำเพลงสนุกขึ้น สามารถสแกน PromptPay QR ข้างๆ เพื่อเป็นกำลังใจในการพัฒนาเวอร์ชันต่อไปได้เลยครับ (ไม่บังคับ ขอบคุณมากๆ ครับ!)
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a id="bottomDownloadBtn" href="#" class="btn btn-primary" data-i18n="btn_download_short">ดาวน์โหลดฟรี</a>
+              <a id="fbPageBtn" href="#" class="btn btn-ghost" style="display:none;" target="_blank" rel="noopener">Facebook Page</a>
+              <a id="bugBtn" href="#" class="btn btn-ghost" style="display:none;" target="_blank" rel="noopener" data-i18n="btn_bug">แจ้งบั๊ก / ขอฟีเจอร์</a>
+            </div>
+          </div>
+          <div class="donate-qr-box">
+            <img src="assets/donate_qr.png" alt="PromptPay Donate QR Code" />
+            <div class="donate-qr-cap" data-i18n="qr_cap">สแกนสนับสนุนค่าโซดา (PromptPay)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Double Hum Audio</strong> • v1.0.0 Donationware • Copyright &copy; 2026 Double Hum Audio. All rights reserved.</p>
+      <p>Built with JUCE. VST and ASIO are trademarks of Steinberg Media Technologies GmbH. Display typography: Cormorant Garamond, Noto Serif Thai &amp; Noto Sans Thai (SIL OFL 1.1).</p>
+      <p data-i18n="footer_disc">Double Hum เป็นซอฟต์แวร์อิสระที่พัฒนาขึ้นใหม่ทั้งหมด ไม่มีความเกี่ยวข้องหรือได้รับการรับรองจากผู้ผลิตฮาร์ดแวร์รายอื่นใด</p>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Image Lightbox Modal -->
+  <div id="lightboxModal" class="modal" role="dialog" aria-modal="true">
+    <div class="lightbox-inner">
+      <button id="lightboxClose" class="modal-close" type="button" aria-label="Close">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div id="lightboxCap" class="lightbox-cap"></div>
+    </div>
+  </div>
+
+  <!-- Donate QR Modal -->
+  <div id="donateModal" class="modal" role="dialog" aria-modal="true">
+    <div class="qr-card">
+      <h3 data-i18n="qr_modal_title">สนับสนุนค่าโซดา</h3>
+      <p data-i18n="qr_modal_sub">สแกนด้วยแอปธนาคารได้ทุกธนาคาร • ขอบคุณที่เป็นกำลังใจให้นักพัฒนาอิสระครับ</p>
+      <div class="donate-qr-box">
+        <img src="assets/donate_qr.png" alt="PromptPay QR" />
+        <div class="donate-qr-cap">PromptPay QR</div>
+      </div>
+      <button id="donateClose" class="btn btn-primary" type="button" data-i18n="btn_close">ปิดหน้าต่าง</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
