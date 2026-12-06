@@ -7,7 +7,7 @@ window.DOUBLE_HUM_CONFIG = {
   fileName: "DoubleHum_v1.0.1_Win64.zip",
   fileSize: "15.3 MB",
   platform: "Windows 10 / 11 (64-bit) • Standalone + VST3",
-  sha256: "F31D8E7E20D0113D9C8B6AE822AD53BE682DA5BE7735A5A4B5E46F807D89DB44",
+  sha256: "3C5F26FAA7BBEA304B87835499CDA4A72CBFF51BC9197335A745405257D3BBAF",
 
   // 1. ลิงก์ดาวน์โหลดไฟล์ ZIP (Windows v1.0.1) และแอป Android Remote (.apk v1.0.0) จาก GitHub Releases
   downloadUrl: "https://github.com/jamezwhisky/double-hum/releases/latest/download/DoubleHum_v1.0.1_Win64.zip",
