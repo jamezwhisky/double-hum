@@ -10,7 +10,8 @@
     btn_soda: "Support / Donate",
     btn_soda_lg: "Support Developer (QR)",
     btn_download_short: "Download Free",
-    btn_download_main: `Download Double Hum ${cfg.version || "v1.0.0"} (${cfg.fileSize || "12.88 MB"})`,
+    btn_download_main: `Download Double Hum ${cfg.version || "v1.1.0"} (${cfg.fileSize || "12.95 MB"})`,
+    btn_android_apk: "Android Remote App (.apk)",
     btn_mirror: "Mirror Download",
     btn_bug: "Report Bug / Feedback",
     btn_close: "Close",
@@ -96,6 +97,10 @@
     if (el) el.href = dlUrl;
   });
 
+  if (cfg.androidApkUrl) {
+    const apk = document.getElementById("androidApkBtn");
+    if (apk) { apk.href = cfg.androidApkUrl; apk.style.display = "inline-flex"; }
+  }
   if (cfg.mirrorUrl) {
     const m = document.getElementById("mirrorBtn");
     if (m) { m.href = cfg.mirrorUrl; m.style.display = "inline-flex"; }

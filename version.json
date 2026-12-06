@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "released": "2026-12-06",
-  "downloadUrl": "https://jamezwhisky.github.io/double-hum/#install",
-  "notesTh": "เวอร์ชัน 1.0.0 เปิดตัว: 53 แอมป์, 27 เสียงแตก 4x OS, 3 Wah (MIDI CC 11), 40 พรีเซต (400 Scene), คลัง IR 100 ช่อง, จูนเนอร์ FFT-YIN",
-  "notesEn": "Initial v1.0.0 release: 53 Amps, 27 4x-OS Drives, 3 Wahs (MIDI CC 11), 40 Presets (400 Scenes), 100 IR Slots, FFT-YIN Tuner."
+  "downloadUrl": "https://github.com/jamezwhisky/double-hum/releases/download/v1.1.0/DoubleHum_v1.1.0_Win64.zip",
+  "notesTh": "ใหม่ใน v1.1.0: เพิ่มระบบ Wi-Fi Mobile Remote (สแกน QR จากในโปรแกรม ใช้ได้ทั้ง iPhone/Android ไม่ต้องลงแอป) + ตัวรับ Bluetooth RFCOMM สำหรับแอป Android Remote!",
+  "notesEn": "New in v1.1.0: Built-in Wi-Fi Mobile Remote (scan QR code in Options -> Mobile Remote for iPhone/Android) + Native Windows Bluetooth RFCOMM server for Double Hum Remote Android app!"
 }
