@@ -10,8 +10,8 @@ window.DOUBLE_HUM_CONFIG = {
   sha256: "26E7CED926EC3695847368DE92CC67DCB73A2043E724D1D7EEE903715DBCA426",
 
   // 1. ลิงก์ดาวน์โหลดไฟล์ ZIP (Windows) และแอป Android Remote (.apk) จาก GitHub Releases
-  downloadUrl: "https://github.com/jamezwhisky/double-hum/releases/download/v1.1.0/DoubleHum_v1.1.0_Win64.zip",
-  androidApkUrl: "https://github.com/jamezwhisky/double-hum/releases/download/v1.1.0/DoubleHumRemote-v1.1.0.apk",
+  downloadUrl: "https://github.com/jamezwhisky/double-hum/releases/latest/download/DoubleHum_v1.1.0_Win64.zip",
+  androidApkUrl: "https://github.com/jamezwhisky/double-hum/releases/latest/download/DoubleHumRemote-v1.1.0.apk",
 
   // 2. ลิงก์สำรอง (Mirror เช่น Google Drive / itch.io — ปล่อยว่าง "" ได้ถ้ายังไม่ใช้)
   mirrorUrl: "",
