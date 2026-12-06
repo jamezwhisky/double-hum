@@ -1,10 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "build": 1,
   "released": "2026-12-06",
-  "downloadUrl": "https://github.com/jamezwhisky/double-hum/releases/latest/download/DoubleHum_v1.0.0_Win64.zip",
-  "notesTh": "Double Hum v1.0.0: แอมป์ & มัลติเอฟเฟกต์กีตาร์/เบส Windows 64-bit (Standalone + VST3) พร้อม 53 แอมป์, 400 Scene, คลัง IR 100 ช่อง, โหมดแนวตั้ง/แนวนอน และรีโมตมือถือ Wi-Fi QR + Android Bluetooth",
-  "notesEn": "Double Hum v1.0.0: Windows 64-bit Guitar & Bass Multi-FX (Standalone + VST3) with 53 amps, 400 scenes, 100 custom IR slots, Portrait/Landscape UI, and Wi-Fi QR + Android Bluetooth Mobile Remote.",
+  "downloadUrl": "https://github.com/jamezwhisky/double-hum/releases/latest/download/DoubleHum_v1.0.1_Win64.zip",
+  "notesTh": "ใหม่ใน v1.0.1:\n• ล็อกปุ่ม Master Volume (OUT -36 ถึง +12 dB) ไม่เด้งดังตอนเปลี่ยน Preset หรือ Scene\n• ลดความดัง Default ลง -11 dB + Brickwall Safety Limiter กันเสียงแตก/หลอดแดง Clip\n• Auto-Save Scene (ปรับค่าแล้วสลับ Scene กลับมาไม่หาย)\n• แก้ Noise Gate พรีเซต Gain สูง & Fuzz (เช่น Dark Moon Comfort) ให้เงียบสนิทตอนไม่ดีด\n• ฟอนต์ตัวหนาอ่านง่ายขึ้น + แถบปรับขนาดตัวอักษร 85%–200% ในหน้า Options",
+  "notesEn": "New in v1.0.1:\n• Locked Global Master Volume (OUT -36 to +12 dB) across all Presets & Scenes\n• Calibrated -11 dB studio headroom + transparent Brickwall Safety Limiter\n• Auto-Save Active Scene before switching\n• Tighter DI-sidechain Noise Gates on high-gain & fuzz presets\n• Bolder UI typography + 85%–200% Text Size slider in Options",
   "androidVersion": "1.0.0",
-  "androidDownloadUrl": "https://github.com/jamezwhisky/double-hum/releases/latest/download/DoubleHumRemote-v1.0.0.apk",
+  "androidDownloadUrl": "https://github.com/jamezwhisky/double-hum/releases/download/v1.0.0/DoubleHumRemote-v1.0.0.apk",
   "androidNotesTh": "Double Hum Remote v1.0.0: ควบคุมผ่าน Bluetooth & Wi-Fi พร้อมโลโก้ Double Humbucker ใหม่ และระบบตรวจสอบอัปเดตในแอป"
 }
