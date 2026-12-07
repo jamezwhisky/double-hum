@@ -8,7 +8,8 @@
     nav_install: "Install & Keys",
     nav_donate: "Donate",
     btn_soda: "Support / Donate",
-    btn_soda_lg: "Support Developer (QR)",
+    btn_soda_lg: "Support Developer",
+    btn_gumroad: "Support Worldwide via Gumroad (Card / PayPal)",
     btn_download_short: "Download Free",
     btn_download_main: `Download Double Hum ${cfg.version || "v1.0.1"} (${cfg.fileSize || "15.3 MB"})`,
     btn_android_apk: "Android Remote App (.apk)",
@@ -64,11 +65,11 @@
     k_wr: "Toggle Wah Auto-Rock",
     keys_hint: "Rebind any key or MIDI CC / Note / Program Change inside Options → Scenes & Wah Control.",
     don_eyebrow: "100% FREE • OPTIONAL DONATIONWARE",
-    don_title: "Enjoying Double Hum? Buy the Developer a Drink!",
-    don_desc: "Double Hum is 100% free with zero locked features. If it helps your practice or recordings, optional support via PromptPay QR is deeply appreciated!",
-    qr_cap: "Scan to Support (PromptPay)",
+    don_title: "Enjoying Double Hum? Support the Developer!",
+    don_desc: "Double Hum is 100% free with zero locked features. If it helps your practice or recordings, optional support via Gumroad (Card / PayPal worldwide) or PromptPay QR (Thailand) is deeply appreciated!",
+    qr_cap: "PromptPay QR (Thailand)",
     qr_modal_title: "Support Double Hum",
-    qr_modal_sub: "Scan with any Thai banking app (PromptPay) — thank you so much for supporting independent audio software!",
+    qr_modal_sub: "Support worldwide via Gumroad (Card / PayPal) or scan PromptPay QR in Thailand — thank you for supporting indie audio software!",
     footer_disc: "Double Hum is an independent original work and is not affiliated with or endorsed by any third-party hardware manufacturer."
   };
 
@@ -78,6 +79,16 @@
     TH[el.getAttribute("data-i18n")] = el.innerHTML;
   });
 
+  const SHOT_MAP = [
+    ["01_FB_HERO_3Themes_Showcase.png", "01_EN_HERO_3Themes_Showcase.png"],
+    ["02_FB_Mobile_Remote_App_BT_WiFi.png", "02_EN_Mobile_Remote_App_BT_WiFi.png"],
+    ["03_FB_Portrait_And_ThaiUI.png", "03_EN_Portrait_And_Landscape.png"],
+    ["04_FB_Wah_And_Scene_Control.png", "04_EN_Wah_And_Scene_Control.png"],
+    ["05_FB_Obsidian_Drives_EQ_Gate.png", "05_EN_Obsidian_Drives_EQ_Gate.png"],
+    ["06_FB_Precision_Tuner.png", "06_EN_Precision_Tuner.png"],
+    ["07_FB_ForestBrass_Split_IR.png", "07_EN_ForestBrass_Split_IR.png"]
+  ];
+
   function applyLang(nextLang) {
     lang = nextLang;
     document.documentElement.lang = lang;
@@ -85,6 +96,19 @@
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const k = el.getAttribute("data-i18n");
       if (dict[k]) el.innerHTML = dict[k];
+    });
+    // Swap promo screenshots between English (shots_en) and Thai (shots)
+    document.querySelectorAll("[data-lightbox]").forEach((el) => {
+      const cur = el.getAttribute("data-lightbox") || "";
+      for (const [thFn, enFn] of SHOT_MAP) {
+        if (cur.endsWith(thFn) || cur.endsWith(enFn)) {
+          const nextSrc = lang === "en" ? `assets/shots_en/${enFn}` : `assets/shots/${thFn}`;
+          el.setAttribute("data-lightbox", nextSrc);
+          const img = el.querySelector("img");
+          if (img) img.src = nextSrc;
+          break;
+        }
+      }
     });
     const langBtn = document.getElementById("langBtn");
     if (langBtn) langBtn.textContent = lang === "en" ? "ไทย" : "EN";
@@ -97,6 +121,12 @@
     if (el) el.href = dlUrl;
   });
 
+  if (cfg.gumroadUrl) {
+    ["gumroadDonateBtn", "gumroadModalBtn"].forEach((id) => {
+      const g = document.getElementById(id);
+      if (g) g.href = cfg.gumroadUrl;
+    });
+  }
   if (cfg.androidApkUrl) {
     const apk = document.getElementById("androidApkBtn");
     if (apk) { apk.href = cfg.androidApkUrl; apk.style.display = "inline-flex"; }
@@ -166,4 +196,7 @@
       dnModal?.classList.remove("open");
     }
   });
+
+  // Start website in English by default (visitors can switch to Thai anytime!)
+  applyLang("en");
 })();

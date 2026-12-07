@@ -222,7 +222,8 @@
               โปรแกรมนี้แจกให้ใช้งานฟรีเต็มรูปแบบ ไม่มีล็อกฟีเจอร์ ไม่มีวันหมดอายุ หากช่วยให้ซ้อมหรือทำเพลงสนุกขึ้น สามารถสแกน PromptPay QR ข้างๆ เพื่อเป็นกำลังใจในการพัฒนาเวอร์ชันต่อไปได้เลยครับ (ไม่บังคับ ขอบคุณมากๆ ครับ!)
             </p>
             <div style="display:flex; flex-wrap:wrap; gap:10px;">
-              <a id="bottomDownloadBtn" href="#" class="btn btn-primary" data-i18n="btn_download_short">ดาวน์โหลดฟรี</a>
+              <a id="gumroadDonateBtn" href="https://whiskerjamez.gumroad.com/l/eugiaw" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="btn_gumroad">สนับสนุนผ่าน Gumroad (บัตร / PayPal)</a>
+              <a id="bottomDownloadBtn" href="#" class="btn btn-ghost" data-i18n="btn_download_short">ดาวน์โหลดฟรี</a>
               <a id="fbPageBtn" href="#" class="btn btn-ghost" style="display:none;" target="_blank" rel="noopener">Facebook Page</a>
               <a id="bugBtn" href="#" class="btn btn-ghost" style="display:none;" target="_blank" rel="noopener" data-i18n="btn_bug">แจ้งบั๊ก / ขอฟีเจอร์</a>
             </div>
@@ -260,9 +261,12 @@
       <p data-i18n="qr_modal_sub">สแกนด้วยแอปธนาคารได้ทุกธนาคาร • ขอบคุณที่เป็นกำลังใจให้นักพัฒนาอิสระครับ</p>
       <div class="donate-qr-box">
         <img src="assets/donate_qr.png" alt="PromptPay QR" />
-        <div class="donate-qr-cap">PromptPay QR</div>
+        <div class="donate-qr-cap" data-i18n="qr_cap">PromptPay QR (Thailand)</div>
       </div>
-      <button id="donateClose" class="btn btn-primary" type="button" data-i18n="btn_close">ปิดหน้าต่าง</button>
+      <div style="display:flex; flex-direction:column; gap:10px; margin-top:14px;">
+        <a id="gumroadModalBtn" href="https://whiskerjamez.gumroad.com/l/eugiaw" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="btn_gumroad">Support Worldwide via Gumroad (Card / PayPal)</a>
+        <button id="donateClose" class="btn btn-ghost" type="button" data-i18n="btn_close">ปิดหน้าต่าง</button>
+      </div>
     </div>
   </div>
 
