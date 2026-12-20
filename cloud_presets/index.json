@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "updated": "2026-12-20",
   "genres": [
     "All Genres",
@@ -16,6 +16,39 @@
     "Ambient"
   ],
   "presets": [
+    {
+      "id": "nam-5153-mesa-metal",
+      "name": "Boosted 5153 Metal (.nam + Dual-IR Pack)",
+      "author": "TONE3000 / Double Hum",
+      "genre": "Metal",
+      "notes": "Real NAM A2 5153 capture + Real Mesa 4x12 & V30 Dual-IR packed inside ONE .dhpreset! Zero setup — click and chug!",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/nam-5153-mesa-metal.dhpreset",
+      "hasNam": true,
+      "hasIr": true,
+      "sizeKb": 423.1
+    },
+    {
+      "id": "nam-jcm800-greenback-rock",
+      "name": "Classic JCM800 British (.nam + Greenback Pack)",
+      "author": "TONE3000 / Double Hum",
+      "genre": "Rock",
+      "notes": "Real NAM A2 JCM800 capture paired with Jester 1998 British 4x12 Greenback SM57 + Studio Plate FDN Reverb.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/nam-jcm800-greenback-rock.dhpreset",
+      "hasNam": true,
+      "hasIr": true,
+      "sizeKb": 424.6
+    },
+    {
+      "id": "nam-deluxe-spring-clean",
+      "name": "Deluxe Reverb Blackface (.nam + Spring Pack)",
+      "author": "TONE3000 / Double Hum",
+      "genre": "Clean",
+      "notes": "Real NAM A2 Deluxe Reverb capture + Real Eminence Open-Back IR + Studio Vintage Spring Tank Reverb.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/nam-deluxe-spring-clean.dhpreset",
+      "hasNam": true,
+      "hasIr": true,
+      "sizeKb": 423.2
+    },
     {
       "id": "arena-brit-800-crunch",
       "name": "Arena Brit 800 Crunch",
