@@ -1,0 +1,163 @@
+{
+  "version": "1.1.0",
+  "updated": "2026-12-20",
+  "genres": [
+    "All Genres",
+    "Rock",
+    "Metal",
+    "Clean",
+    "Blues",
+    "Thai Pop / Rock",
+    "Indie",
+    "Funk",
+    "Jazz",
+    "Worship",
+    "Bass",
+    "Ambient"
+  ],
+  "presets": [
+    {
+      "id": "arena-brit-800-crunch",
+      "name": "Arena Brit 800 Crunch",
+      "author": "Double Hum Team",
+      "genre": "Rock",
+      "notes": "Classic JCM800 '81 + Golden Horseman boost + Power Amp SIC punch. Great on humbuckers or P90.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/arena-brit-800-crunch.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.6
+    },
+    {
+      "id": "dual-ir-studio-blend-pack",
+      "name": "Dual-IR Studio Blend (Self-Contained Pack)",
+      "author": "Double Hum Team",
+      "genre": "Rock",
+      "notes": "Showcases v1.1.0 Dual-IR Blender (SM57 + Ribbon 121 WAVs embedded right inside this single .dhpreset file!).",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/dual-ir-studio-blend-pack.dhpreset",
+      "hasNam": false,
+      "hasIr": true,
+      "sizeKb": 34.3
+    },
+    {
+      "id": "modern-djent-precision",
+      "name": "Modern Djent Precision",
+      "author": "Double Hum Team",
+      "genre": "Metal",
+      "notes": "Razor-tight Drop C / 7-string djent rig with DI-Sidechain Decimate Gate + Horizon Tight OD + Solaris Djent.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/modern-djent-precision.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.7
+    },
+    {
+      "id": "thai-modern-arena-rock",
+      "name": "Thai Modern Arena Rock",
+      "author": "JamezWhisky",
+      "genre": "Thai Pop / Rock",
+      "notes": "โทนร็อกไทยยุคใหม่ พุ่งหนา ชัดทุกโน้ต สลับซีนคลีน-ริฟฟ์-โซโล่พร้อม PG-Fourteen FET Drive ได้ทันที",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/thai-modern-arena-rock.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.8
+    },
+    {
+      "id": "thai-indie-clean-sparkle",
+      "name": "Thai Indie Clean Sparkle",
+      "author": "JamezWhisky",
+      "genre": "Thai Pop / Rock",
+      "notes": "คลีนเด้งใสสไตล์ป็อปอินดี้ไทย Chime TB30 + Optical Comp + Tri-Chorus หวานๆ",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/thai-indie-clean-sparkle.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.7
+    },
+    {
+      "id": "studio-crystal-twin",
+      "name": "Studio Crystal Twin",
+      "author": "Double Hum Team",
+      "genre": "Clean",
+      "notes": "Glassy blackface headroom with Optical LA smoothness, gentle stereo chorus, and vintage spring reverb.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/studio-crystal-twin.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.6
+    },
+    {
+      "id": "texas-blues-edge",
+      "name": "Texas SRV Edge",
+      "author": "Double Hum Team",
+      "genre": "Blues",
+      "notes": "Punchy Super 410 edge-of-breakup pushed by Green 808 OD and Cry-Vintage 95 Wah. Loves neck single-coils.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/texas-blues-edge.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.6
+    },
+    {
+      "id": "dreamy-shoegaze-wall",
+      "name": "Dreamy Shoegaze Wall",
+      "author": "Double Hum Team",
+      "genre": "Indie",
+      "notes": "Lush Chime AC15 + Velvet Sustain Fuzz into Modulated Chorus Delay and Grand Cathedral reverb.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/dreamy-shoegaze-wall.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.6
+    },
+    {
+      "id": "70s-strat-funk-quack",
+      "name": "70s Strat Funk Quack",
+      "author": "Double Hum Team",
+      "genre": "Funk",
+      "notes": "Snappy FET 1176 compression + Deluxe 65 + Clyde McCoy 67 Wah for tight rhythmic funk comps.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/70s-strat-funk-quack.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.6
+    },
+    {
+      "id": "warm-hollowbody-jazz",
+      "name": "Warm Hollowbody Club",
+      "author": "Double Hum Team",
+      "genre": "Jazz",
+      "notes": "Silky Jazz Solid 120 clean with subtle warmth, smooth optical leveling, and intimate wood club room.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/warm-hollowbody-jazz.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.6
+    },
+    {
+      "id": "worship-dotted8-swell",
+      "name": "Worship Dotted-8th Swell",
+      "author": "Double Hum Team",
+      "genre": "Worship",
+      "notes": "Boutique DC30 chime + Royal Dual OD stage-2 drive + Dual Dotted-8th Delay + Ambient Cloud Reverb.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/worship-dotted8-swell.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.6
+    },
+    {
+      "id": "modern-punch-grit-bass",
+      "name": "Modern Punch Grit Bass",
+      "author": "Double Hum Team",
+      "genre": "Bass",
+      "notes": "Tight low-end with parallel CMOS grit on Bass GritDrive + FET 1176 Punch + 8x10 Heritage Fridge.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/modern-punch-grit-bass.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.6
+    },
+    {
+      "id": "deep-space-shimmer-pad",
+      "name": "Deep Space Shimmer Pad",
+      "author": "Double Hum Team",
+      "genre": "Ambient",
+      "notes": "Cinematic stereo swells using Octave Up (+1) Shimmer + Ambient Swell Delay + Grand Cathedral + Stereo Doubler.",
+      "url": "https://jamezwhisky.github.io/double-hum/cloud_presets/presets/deep-space-shimmer-pad.dhpreset",
+      "hasNam": false,
+      "hasIr": false,
+      "sizeKb": 28.6
+    }
+  ]
+}

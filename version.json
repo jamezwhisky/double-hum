@@ -1,10 +1,11 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "build": 1,
-  "released": "2026-12-06",
-  "downloadUrl": "https://github.com/jamezwhisky/double-hum/releases/latest/download/DoubleHum_v1.0.1_Win64.zip",
-  "notesTh": "ใหม่ใน v1.0.1:\n• ล็อกปุ่ม Master Volume (OUT -36 ถึง +12 dB) ไม่เด้งดังตอนเปลี่ยน Preset หรือ Scene\n• ลดความดัง Default ลง -11 dB + Brickwall Safety Limiter กันเสียงแตก/หลอดแดง Clip\n• Auto-Save Scene (ปรับค่าแล้วสลับ Scene กลับมาไม่หาย)\n• แก้ Noise Gate พรีเซต Gain สูง & Fuzz (เช่น Dark Moon Comfort) ให้เงียบสนิทตอนไม่ดีด\n• ฟอนต์ตัวหนาอ่านง่ายขึ้น + แถบปรับขนาดตัวอักษร 85%–200% ในหน้า Options",
-  "notesEn": "New in v1.0.1:\n• Locked Global Master Volume (OUT -36 to +12 dB) across all Presets & Scenes\n• Calibrated -11 dB studio headroom + transparent Brickwall Safety Limiter\n• Auto-Save Active Scene before switching\n• Tighter DI-sidechain Noise Gates on high-gain & fuzz presets\n• Bolder UI typography + 85%–200% Text Size slider in Options",
+  "released": "2026-12-20",
+  "downloadUrl": "https://github.com/jamezwhisky/double-hum/releases/latest/download/DoubleHum_v1.1.0_Win64.zip",
+  "macDownloadUrl": "https://github.com/jamezwhisky/double-hum/releases/latest/download/DoubleHum_v1.1.0_macOS_Universal.zip",
+  "notesTh": "ใหม่ใน v1.1.0:\n• รองรับไฟล์ .nam (Neural Amp Modeler) เต็มรูปแบบ พร้อม Input/Output dB, EQ 3 ย่าน และ Auto-Normalize -18 dB\n• Dual-IR Blender: มิกซ์ Custom .wav IR พร้อมกัน 2 ตู้ (IR A + IR B) ปรับหน่วงเฟส 0.0–2.0 ms และกลับเฟสได้\n• อัปเกรดฟีลลิ่ง 53 หัวแอมป์ด้วย Power Amp Rail Sag + Speaker Impedance Curve (SIC)\n• แชร์พรีเซตแพ็กเดียว (.dhpreset) รวม 10 Scenes + ไฟล์ IR/.nam ในไฟล์เดียว\n• ระบบ Cloud Presets ในแท็บ Cloud ค้นหาและโหลดโทนแยกตาม Genre + ปุ่ม Share อัปโหลดขึ้นคลาวด์\n• รองรับ macOS Universal (Apple Silicon + Intel — AU / VST3 / Standalone)",
+  "notesEn": "New in v1.1.0:\n• Native .nam Neural Amp Modeler support (WaveNet / A2 / LSTM / ConvNet) with 3-band EQ & -18 dB loudness normalize\n• Dual-IR Blender: blend two custom .wav IRs (IR A + IR B) with 0.0–2.0 ms phase-alignment delay & Phase B invert\n• Upgraded feel across all 53 amps: dynamic Power Amp rail sag + reactive Speaker Impedance Curve (SIC)\n• Single-file self-contained .dhpreset bundles (rig + 10 Scenes + embedded IR A/B & .nam)\n• Cloud Presets tab with Genre filtering, 1-click download & Share upload workflow\n• Native macOS Universal support (Apple Silicon + Intel — AU / VST3 / Standalone)",
   "androidVersion": "1.0.0",
   "androidDownloadUrl": "https://github.com/jamezwhisky/double-hum/releases/download/v1.0.0/DoubleHumRemote-v1.0.0.apk",
   "androidNotesTh": "Double Hum Remote v1.0.0: ควบคุมผ่าน Bluetooth & Wi-Fi พร้อมโลโก้ Double Humbucker ใหม่ และระบบตรวจสอบอัปเดตในแอป"

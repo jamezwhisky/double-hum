@@ -1,0 +1,110 @@
+name: Publish Approved Cloud Preset
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  publish-preset:
+    if: github.event.label.name == 'approved'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download, Validate & Index .dhpreset from Issue
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - << 'PYEOF'
+          import json, os, re, urllib.request
+          from pathlib import Path
+
+          body = os.environ.get("ISSUE_BODY", "")
+          title = os.environ.get("ISSUE_TITLE", "")
+          user = os.environ.get("ISSUE_USER", "Community")
+          num = os.environ.get("ISSUE_NUMBER", "0")
+
+          # Find first .dhpreset or GitHub user-attachments link in issue body
+          urls = re.findall(r'https://[^\s\)\"\'>]+', body)
+          preset_url = None
+          for u in urls:
+              if ".dhpreset" in u.lower() or "github.com/user-attachments/files/" in u.lower():
+                  preset_url = u.rstrip('.,;)')
+                  break
+
+          if not preset_url:
+              raise SystemExit("No .dhpreset attachment URL found in issue body!")
+
+          req = urllib.request.Request(preset_url, headers={"User-Agent": "DoubleHum-CloudBot/1.1"})
+          raw = urllib.request.urlopen(req, timeout=30).read()
+          if len(raw) > 12 * 1024 * 1024:
+              raise SystemExit("Preset bundle exceeds 12 MB safety limit!")
+
+          data = json.loads(raw.decode("utf-8"))
+          if data.get("format") != "doublehum-bundle-v1" or not data.get("rigXml"):
+              raise SystemExit("Invalid .dhpreset bundle format!")
+
+          def field(label, fallback):
+              m = re.search(rf'\*\*{re.escape(label)}:\*\*\s*(.+)', body)
+              return m.group(1).strip() if m else fallback
+
+          name = field("Preset Name", data.get("name") or f"Community Tone #{num}")
+          author = field("Author", data.get("author") or user)
+          genre = field("Genre", data.get("genre") or "Rock")
+          notes = field("Notes", data.get("notes") or "")
+
+          slug = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-') or f"preset-{num}"
+          slug = f"{slug}-{num}"
+
+          assets = data.get("assets") or []
+          has_nam = any((a.get("role") == "nam") for a in assets if isinstance(a, dict))
+          has_ir = any((a.get("role") in ("irA", "irB")) for a in assets if isinstance(a, dict))
+
+          presets_dir = Path("cloud_presets/presets")
+          presets_dir.mkdir(parents=True, exist_ok=True)
+          out_file = presets_dir / f"{slug}.dhpreset"
+          out_file.write_bytes(raw)
+
+          idx_path = Path("cloud_presets/index.json")
+          idx = json.loads(idx_path.read_text(encoding="utf-8"))
+          presets = [p for p in idx.get("presets", []) if p.get("id") != slug]
+          presets.insert(0, {
+              "id": slug,
+              "name": name,
+              "author": author,
+              "genre": genre,
+              "notes": notes,
+              "url": f"https://jamezwhisky.github.io/double-hum/cloud_presets/presets/{slug}.dhpreset",
+              "hasNam": has_nam,
+              "hasIr": has_ir,
+              "sizeKb": max(1, round(len(raw) / 1024.0, 1)),
+          })
+          idx["presets"] = presets
+          idx_path.write_text(json.dumps(idx, ensure_ascii=False, indent=2), encoding="utf-8")
+          print(f"Published {slug}.dhpreset ({genre}) by {author}")
+          PYEOF
+
+      - name: Commit & Push Updated Cloud Catalog
+        run: |
+          git config user.name "Double Hum Cloud Bot"
+          git config user.email "bot@doublehum.audio"
+          git add cloud_presets/
+          git commit -m "Cloud Preset: publish issue #${{ github.event.issue.number }}"
+          git push
+
+      - name: Comment & Close Issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue comment "${{ github.event.issue.number }}" --repo "${{ github.repository }}" \
+            --body "Published to **Double Hum Cloud Presets**! Players can now browse & download it directly in the app's **Cloud** tab and on https://jamezwhisky.github.io/double-hum/#cloud"
+          gh issue close "${{ github.event.issue.number }}" --repo "${{ github.repository }}"

@@ -4,6 +4,7 @@
 
   const EN = {
     nav_features: "Features",
+    nav_cloud: "Cloud Presets",
     nav_gallery: "Screenshots",
     nav_install: "Install & Keys",
     nav_donate: "Donate",
@@ -11,49 +12,53 @@
     btn_soda_lg: "Support Developer",
     btn_gumroad: "Support Worldwide via Gumroad (Card / PayPal)",
     btn_download_short: "Download Free",
-    btn_download_main: `Download Double Hum ${cfg.version || "v1.0.1"} (${cfg.fileSize || "15.3 MB"})`,
+    btn_download_main: `Download Windows ${cfg.version || "v1.1.0"} (${cfg.fileSize || "16 MB"})`,
+    btn_download_mac: `Download macOS Universal (${cfg.macFileSize || "AU / VST3 / App"})`,
     btn_android_apk: "Android Remote App (.apk)",
     btn_mirror: "Mirror Download",
+    btn_share_preset: "+ Share Your Preset",
     btn_bug: "Report Bug / Feedback",
     btn_close: "Close",
-    hero_eyebrow: `${(cfg.version || "v1.0.1").toUpperCase()} RELEASE • WINDOWS 64-BIT • FREE / DONATIONWARE`,
-    hero_title: "Double Hum — Free Guitar & Bass Multi-FX Workstation",
-    hero_sub: "Standalone (.exe) + VST3 plugin for Windows 64-bit. Extract and play immediately — zero runtime dependencies, zero nag screens, 100% free donationware.",
-    st_amps: "Guitar & Bass Amps",
-    st_drives: "4x OS Drive Pedals",
-    st_scenes: "Ready Tones (40×10)",
-    st_irs: "Custom IR Bank Slots",
-    st_wah: "Wahs + MIDI CC 11",
+    hero_eyebrow: `${(cfg.version || "v1.1.0").toUpperCase()} RELEASE • WINDOWS & MACOS UNIVERSAL + .NAM LOADER • FREE`,
+    hero_title: "Double Hum — Free Guitar & Bass Multi-FX + .nam Loader",
+    hero_sub: "Standalone, VST3 & AU workstation for Windows 64-bit and macOS Universal (Apple Silicon & Intel). Native Neural Amp Modeler (.nam), Dual-IR Blender, Power Amp + Speaker Impedance Curve, single-file .dhpreset bundles, and Genre-tagged Cloud Presets.",
+    st_nam: "Neural Amp Modeler",
+    st_amps: "Amps + Power SIC",
+    st_dualir: "Dual-IR Blender",
+    st_cloud: "Cloud Presets",
+    st_os: "AU / VST3 / App",
     st_free: "Forever Free",
     feat_heading: "Built for Practice, Studio Recording & Live Gigs",
-    feat_sub: "100% original clean-room DSP with model-specific amp knobs, dynamic pick response, and parallel stereo routing.",
-    f1_t: "53 Amps & 27 4x-OS Drives",
-    f1_d: "From glassy cleans and classic Brit 800 '81 crunch to modern high-gain, djent, and 10 dedicated bass heads, paired with 27 drives/fuzzes including Golden Horseman & PG-Fourteen FET Drive.",
-    f2_t: "40 Presets × 10 Song Scenes (400 Tones)",
-    f2_d: "20 International + 20 Thai rock & pop presets. Every preset includes 10 tailored Scenes (S1–S10) covering rhythm, clean intro, lead solo, wah, and ambient parts.",
-    f3_t: "Parallel Split A/B & 100 Custom IRs",
-    f3_d: "12 free-routing slots with parallel Path A/B splitting for dual cabs or dual amps, 24 built-in cabs + 14 studio mics (dual-mic blend & phase invert), plus a 100-slot .wav IR loader.",
-    f4_t: "3 Wah Models + MIDI Expression Pedal",
-    f4_d: "Cry-Vintage 95, Clyde McCoy 67, and Bad-Horsie Modern wahs with continuous MIDI Expression Pedal (CC 0–127), Auto-Engage, heel/toe invert, and Auto-Rock sweep.",
-    f5_t: "6 Boutique EQs, 3 Gates & Stereo Mod",
-    f5_d: "7-Band Graphic EQ + 5 modular amp/pedal tone stacks, Dual Envelope DI-Sidechain Gate, 3-mode JFET Clamp Gate, and cubic-interpolated Chorus / Through-Zero Flanger / 3D Rotary.",
-    f6_t: "FFT-YIN Tuner • 3 Themes • TH/EN UI",
-    f6_d: "4096-pt FFT-YIN tuner accurate to +/-0.07 cents with live harmonic spectrum and Drop tuning presets. Switch between Ivory, Obsidian, and Forest & Brass themes anytime.",
+    feat_sub: "Major v1.1.0 Upgrade — Native .nam Loader, Dual-IR Blender, Power Amp + Speaker Impedance Curve, Cloud Presets by Genre, and macOS Universal!",
+    f1_t: "Native .nam Neural Amp Modeler",
+    f1_d: "Load community .nam amp & pedal captures (WaveNet / A2 / LSTM / ConvNet) directly from Tone3000 with Input/Output dB trim, 3-band EQ, and -18 dB loudness Auto-Normalize.",
+    f2_t: "Upgraded Feel: Power Amp + Speaker Impedance Curve",
+    f2_d: "All 53 built-in guitar & bass amps now feature dynamic power-supply rail sag, warm output transformer saturation, and reactive Speaker Impedance Curves (cab resonance + voice-coil rise).",
+    f3_t: "Dual-IR Blender + Parallel Split A/B",
+    f3_d: "Blend two custom .wav cabinet IRs simultaneously (IR A + IR B) with fractional phase-alignment delay (0.0–2.0 ms), Phase B invert, 100-slot IR Bank, and 24 dual-mic built-in cabs.",
+    f4_t: "Single-File .dhpreset Bundles & Cloud Presets",
+    f4_d: "Pack your entire rig, all 10 Scenes, custom IR A/B .wavs, and .nam models into one portable .dhpreset file. Browse, filter by Genre, and load community tones directly in the Cloud tab.",
+    f5_t: "Windows & macOS Universal + 6 Languages + 3 Themes",
+    f5_d: "Runs natively on Windows 64-bit (VST3/Standalone) and macOS Apple Silicon & Intel (AU/VST3/Standalone), with Wi-Fi QR Mobile Remote, 6 languages, Portrait mode, and 85%–200% Text Size.",
+    f6_t: "40 Presets × 10 Shared-Board Scenes, 3 Wahs & Tuner",
+    f6_d: "40 factory rigs with true Shared-Pedalboard 10-Scene switching (gear & knobs sync across scenes, bypass toggles per scene), 27 4x-OS drives, 3 MIDI Wahs, locked Master Volume, and FFT-YIN Tuner.",
+    cloud_heading: "Cloud Presets — Community Tone Exchange by Genre",
+    cloud_sub: "Download self-contained .dhpreset packs below or load them in 1 click directly inside Double Hum's Cloud tab! Each pack includes the full rig, 10 scenes, and any embedded IR/.nam files.",
     gal_heading: "Real In-App Screenshots",
     gal_sub: "Click any screenshot to inspect full-screen details.",
     g1: "Wireless Mobile Remote • Wi-Fi QR & Android Bluetooth App with Real Icons",
-    g2: "Portrait Vertical & Landscape Modes • Full Thai / English Interface",
+    g2: "Portrait Vertical & Landscape Modes • 6 Languages & 85%–200% Font Scale",
     g3: "Wah & 10-Scene Control • Keyboard, MIDI CC/Note/PC & Expression Pedal",
     g4: "Obsidian Dark Theme • 27 4x-OS Drives, 6 Tone Stack EQs & 3 Noise Gates",
     g5: "Precision FFT-YIN Tuner with Live Spectrum & Drop Tuning Modes",
-    g6: "Forest & Brass Theme • Parallel Split A/B Dual Cab & 100 Custom IR Bank",
+    g6: "Forest & Brass Theme • Parallel Split A/B, Dual-IR Blender & 100 Custom IR Bank",
     inst_heading: "Installation & Default Hotkeys",
-    inst_sub: "Statically linked runtime — works out of the box with no extra VC++ Redistributable required.",
-    inst_title: "3-Step Quick Setup",
-    step1: "<strong>Standalone:</strong> Extract <span class='code-pill'>DoubleHum_v1.0.1_Win64.zip</span> and launch <span class='code-pill'>Double Hum.exe</span>.",
-    step2: "<strong>VST3 Plugin:</strong> Copy the entire <span class='code-pill'>Double Hum.vst3</span> folder into <span class='code-pill'>C:\\Program Files\\Common Files\\VST3\\</span> and rescan plugins in your DAW.",
-    step3: "<strong>Audio Setup:</strong> Click <span class='code-pill'>AUDIO / ASIO</span> at the top-right to choose your ASIO interface or Windows Audio (WASAPI).",
-    smartscreen_note: "<strong>Windows SmartScreen Notice:</strong> As an independent unsigned freeware release, Windows may show 'Windows protected your PC'. Click <strong>More info → Run anyway</strong> and verify the SHA-256 checksum above.",
+    inst_sub: "Windows builds use a statically linked runtime (no VC++ needed) • macOS builds are Universal Binaries for Apple Silicon (M1–M4) & Intel.",
+    inst_title: "Quick Setup (Windows & macOS)",
+    step1: "<strong>Windows (Standalone &amp; VST3):</strong> Extract <span class='code-pill'>DoubleHum_v1.1.0_Win64.zip</span> and launch <span class='code-pill'>Double Hum.exe</span>. For DAWs, copy <span class='code-pill'>Double Hum.vst3</span> into <span class='code-pill'>C:\\Program Files\\Common Files\\VST3\\</span>.",
+    step2: "<strong>macOS Universal (AU / VST3 / App):</strong> Extract <span class='code-pill'>DoubleHum_v1.1.0_macOS_Universal.zip</span>, move <span class='code-pill'>Double Hum.app</span> to Applications, <span class='code-pill'>Double Hum.component</span> to <span class='code-pill'>~/Library/Audio/Plug-Ins/Components/</span>, and <span class='code-pill'>Double Hum.vst3</span> to <span class='code-pill'>~/Library/Audio/Plug-Ins/VST3/</span>.",
+    step3: "<strong>Audio Setup &amp; Updates:</strong> Click <span class='code-pill'>AUDIO / ASIO</span> at the top-right to select your ASIO / CoreAudio interface, and use <span class='code-pill'>Options → Check for Updates</span> anytime.",
+    smartscreen_note: "<strong>SmartScreen / macOS Gatekeeper Notice:</strong> As an independent unsigned freeware release, Windows may show SmartScreen (click <strong>More info → Run anyway</strong>). On macOS, Right-Click → <strong>Open</strong> (or run <span class='code-pill'>xattr -cr \"Double Hum.app\"</span> in Terminal).",
     keys_title: "Default Keyboard & MIDI",
     k_s1: "Recall Scene S1 – S9",
     k_s10: "Recall Scene S10",
@@ -89,6 +94,92 @@
     ["07_FB_ForestBrass_Split_IR.png", "07_EN_ForestBrass_Split_IR.png"]
   ];
 
+  // Cloud Presets state
+  let cloudPresets = [];
+  let cloudGenres = ["All Genres", "Rock", "Metal", "Clean", "Blues", "Thai Pop / Rock", "Indie", "Funk", "Jazz", "Worship", "Bass", "Ambient"];
+  let activeGenre = "All Genres";
+  let cloudQuery = "";
+
+  function escapeHtml(s) {
+    return String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function renderCloudPills() {
+    const host = document.getElementById("cloudGenrePills");
+    if (!host) return;
+    host.innerHTML = cloudGenres.map((g) => {
+      const cls = g === activeGenre ? "genre-pill active" : "genre-pill";
+      return `<button type="button" class="${cls}" data-genre="${escapeHtml(g)}">${escapeHtml(g)}</button>`;
+    }).join("");
+    host.querySelectorAll(".genre-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeGenre = btn.getAttribute("data-genre") || "All Genres";
+        renderCloudPills();
+        renderCloudCards();
+      });
+    });
+  }
+
+  function renderCloudCards() {
+    const grid = document.getElementById("cloudGrid");
+    if (!grid) return;
+    const q = cloudQuery.trim().toLowerCase();
+    const filtered = cloudPresets.filter((p) => {
+      if (activeGenre !== "All Genres" && (p.genre || "").toLowerCase() !== activeGenre.toLowerCase()) return false;
+      if (!q) return true;
+      const hay = `${p.name || ""} ${p.author || ""} ${p.genre || ""} ${p.notes || ""}`.toLowerCase();
+      return hay.includes(q);
+    });
+
+    if (!filtered.length) {
+      const msg = lang === "en"
+        ? "No presets match this filter yet. Be the first to share one!"
+        : "ยังไม่มีพรีเซตในหมวดหมู่นี้ มาเป็นคนแรกที่แชร์โทนกันเถอะ!";
+      grid.innerHTML = `<div class="panel" style="grid-column:1 / -1; text-align:center; color:var(--sand);">${msg}</div>`;
+      return;
+    }
+
+    const dlLabel = lang === "en" ? "Download .dhpreset" : "โหลด .dhpreset";
+    grid.innerHTML = filtered.map((p) => {
+      const badges = [];
+      if (p.hasNam) badges.push(`<span class="cloud-badge">.nam Included</span>`);
+      if (p.hasIr) badges.push(`<span class="cloud-badge ir">Dual-IR Included</span>`);
+      const sizeStr = p.sizeKb ? `${p.sizeKb} KB` : ".dhpreset";
+      return `
+        <article class="cloud-card">
+          <div class="cloud-card-top">
+            <span class="cloud-genre-tag">${escapeHtml(p.genre || "Rock")}</span>
+            <div class="cloud-badges">${badges.join("")}</div>
+          </div>
+          <h4>${escapeHtml(p.name)}</h4>
+          <div class="cloud-meta">by ${escapeHtml(p.author || "Community")}</div>
+          <p class="cloud-notes">${escapeHtml(p.notes || "")}</p>
+          <div class="cloud-card-foot">
+            <span class="cloud-size">${escapeHtml(sizeStr)}</span>
+            <a class="btn btn-ghost" style="padding:6px 14px; font-size:12.5px;" href="${escapeHtml(p.url)}" download>${dlLabel}</a>
+          </div>
+        </article>`;
+    }).join("");
+  }
+
+  async function loadCloudCatalog() {
+    renderCloudPills();
+    try {
+      const res = await fetch(`cloud_presets/index.json?t=${Date.now()}`);
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json();
+      if (Array.isArray(data.genres) && data.genres.length) cloudGenres = data.genres;
+      cloudPresets = Array.isArray(data.presets) ? data.presets : [];
+      renderCloudPills();
+      renderCloudCards();
+    } catch (e) {
+      const grid = document.getElementById("cloudGrid");
+      if (grid) {
+        grid.innerHTML = `<div class="panel" style="grid-column:1 / -1; text-align:center; color:var(--sand);">Cloud catalog will appear once hosted on GitHub Pages (or open the Cloud tab inside Double Hum v1.1.0).</div>`;
+      }
+    }
+  }
+
   function applyLang(nextLang) {
     lang = nextLang;
     document.documentElement.lang = lang;
@@ -97,6 +188,12 @@
       const k = el.getAttribute("data-i18n");
       if (dict[k]) el.innerHTML = dict[k];
     });
+    const searchEl = document.getElementById("cloudSearchInput");
+    if (searchEl) {
+      searchEl.placeholder = lang === "en" ? "Search tone, author, amp..." : "ค้นหาชื่อโทน, ผู้สร้าง, แอมป์...";
+    }
+    renderCloudCards();
+
     // Swap promo screenshots between English (shots_en) and Thai (shots)
     document.querySelectorAll("[data-lightbox]").forEach((el) => {
       const cur = el.getAttribute("data-lightbox") || "";
@@ -121,6 +218,10 @@
     if (el) el.href = dlUrl;
   });
 
+  if (cfg.macDownloadUrl) {
+    const mac = document.getElementById("macDownloadBtn");
+    if (mac) { mac.href = cfg.macDownloadUrl; mac.style.display = "inline-flex"; }
+  }
   if (cfg.gumroadUrl) {
     ["gumroadDonateBtn", "gumroadModalBtn"].forEach((id) => {
       const g = document.getElementById(id);
@@ -163,6 +264,12 @@
     });
   }
 
+  // Cloud search input
+  document.getElementById("cloudSearchInput")?.addEventListener("input", (e) => {
+    cloudQuery = e.target.value || "";
+    renderCloudCards();
+  });
+
   // Language toggle
   document.getElementById("langBtn")?.addEventListener("click", () => {
     applyLang(lang === "th" ? "en" : "th");
@@ -197,6 +304,7 @@
     }
   });
 
-  // Start website in English by default (visitors can switch to Thai anytime!)
+  // Start website in English by default + load live Cloud Presets catalog!
   applyLang("en");
+  loadCloudCatalog();
 })();

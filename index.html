@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Double Hum — Free Guitar &amp; Bass Multi-FX Workstation (Standalone + VST3)</title>
-  <meta name="description" content="Double Hum v1.0.1 — ซอฟต์แวร์จำลองแอมป์และมัลติเอฟเฟกต์กีตาร์/เบส ฟรี 100% (Standalone + VST3 บน Windows 64-bit) 53 แอมป์, 27 เสียงแตก, 3 Wah, 40 พรีเซต 400 Scene, คลัง IR 100 ช่อง, รองรับ ASIO และ MIDI Expression Pedal" />
+  <title>Double Hum v1.1.0 — Free Guitar &amp; Bass Multi-FX + .nam Loader (Windows &amp; macOS)</title>
+  <meta name="description" content="Double Hum v1.1.0 — Free Guitar &amp; Bass Multi-FX Workstation (Standalone, VST3 &amp; AU for Windows &amp; macOS Universal). Native .nam Neural Amp Modeler, Dual-IR Blender, Power Amp + Speaker Impedance Curve, Cloud Presets by Genre, and single-file .dhpreset bundles." />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="icon" type="image/png" href="assets/logo.png" />
 
-  <!-- Open Graph / Facebook Rich Link Preview -->
+  <!-- Open Graph / Social Rich Link Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jamezwhisky.github.io/double-hum/" />
-  <meta property="og:title" content="Double Hum v1.0 — แอมป์ &amp; มัลติเอฟเฟกต์กีตาร์/เบส ฟรี! (Standalone + VST3)" />
-  <meta property="og:description" content="53 แอมป์ • 27 เสียงแตก 4x OS • 3 Wah • 40 พรีเซตสากล/ไทย (400 Scene) • Parallel Split A/B • คลัง IR 100 ช่อง • จูนเนอร์ FFT-YIN • 3 ธีมสี + เมนูภาษาไทย" />
-  <meta property="og:image" content="https://jamezwhisky.github.io/double-hum/assets/shots/00_FB_COVER_Banner_1920x1008.png" />
+  <meta property="og:title" content="Double Hum v1.1.0 — Free Guitar &amp; Bass Multi-FX + .nam Loader (Win &amp; Mac)" />
+  <meta property="og:description" content="Native .nam Loader • Dual-IR Blender • Power Amp + Speaker Impedance Curve • 53 Amps • 27 Drives • Cloud Presets by Genre • .dhpreset Single-File Bundles • Windows &amp; macOS Universal" />
+  <meta property="og:image" content="https://jamezwhisky.github.io/double-hum/assets/shots_en/01_EN_HERO_3Themes_Showcase.png" />
   <meta property="og:image:width" content="1920" />
   <meta property="og:image:height" content="1008" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -29,6 +29,7 @@
       </a>
       <nav class="nav-links">
         <a href="#features" data-i18n="nav_features">ฟีเจอร์เด่น</a>
+        <a href="#cloud" data-i18n="nav_cloud">Cloud Presets</a>
         <a href="#gallery" data-i18n="nav_gallery">ภาพหน้าจอ</a>
         <a href="#install" data-i18n="nav_install">วิธีติดตั้ง &amp; คีย์ลัด</a>
         <a href="#donate" data-i18n="nav_donate">สนับสนุนค่าโซดา</a>
@@ -44,38 +45,39 @@
   <main>
     <section class="hero">
       <div class="container">
-        <div class="eyebrow" data-i18n="hero_eyebrow">v1.0.1 RELEASE • WINDOWS 64-BIT + ANDROID REMOTE • FREE</div>
-        <h1 data-i18n="hero_title">Double Hum — แอมป์ &amp; มัลติเอฟเฟกต์กีตาร์/เบส ฟรี 100%</h1>
+        <div class="eyebrow" data-i18n="hero_eyebrow">v1.1.0 RELEASE • WINDOWS &amp; MACOS UNIVERSAL + .NAM LOADER • FREE</div>
+        <h1 data-i18n="hero_title">Double Hum — แอมป์, .nam Loader &amp; มัลติเอฟเฟกต์กีตาร์/เบส ฟรี 100%</h1>
         <p class="hero-sub" data-i18n="hero_sub">
-          เวิร์กสเตชันจำลองแอมป์และเอฟเฟกต์ครบจบในตัวเดียว (Standalone + VST3) แตกไฟล์แล้วเปิดเล่นได้เลย พร้อมระบบรีโมตมือถือผ่าน Wi-Fi QR และแอป Android Bluetooth
+          เวิร์กสเตชันกีตาร์/เบสครบจบในตัวเดียว รองรับทั้ง Windows (Standalone + VST3) และ macOS Universal (AU + VST3 + Standalone) โหลดไฟล์ .nam, มิกซ์ Dual-IR Blender, แชร์พรีเซตแพ็กเดียว .dhpreset และโหลดโทน Cloud Presets แยกตามแนวเพลงได้ทันที!
         </p>
 
         <div class="hero-cta">
-          <a id="heroDownloadBtn" href="#" class="btn btn-primary btn-lg" data-i18n="btn_download_main">ดาวน์โหลด Double Hum v1.0.1 (15.3 MB)</a>
+          <a id="heroDownloadBtn" href="#" class="btn btn-primary btn-lg" data-i18n="btn_download_main">ดาวน์โหลด Windows v1.1.0 (.zip)</a>
+          <a id="macDownloadBtn" href="#" class="btn btn-primary btn-lg" style="display:none;" data-i18n="btn_download_mac">ดาวน์โหลด macOS Universal (.zip)</a>
           <a id="androidApkBtn" href="#" class="btn btn-ghost btn-lg" style="display:none;" data-i18n="btn_android_apk">แอป Android Remote (.apk)</a>
           <a id="mirrorBtn" href="#" class="btn btn-ghost btn-lg" style="display:none;" target="_blank" rel="noopener" data-i18n="btn_mirror">ลิงก์สำรอง (Mirror)</a>
           <button id="heroDonateBtn" class="btn btn-ghost btn-lg" type="button" data-i18n="btn_soda_lg">สนับสนุนค่าโซดา (QR)</button>
         </div>
 
         <div class="meta-line">
-          <span id="platformMeta">Windows 10 / 11 (64-bit) • Standalone + VST3</span>
+          <span id="platformMeta">Windows 10/11 (64-bit) &amp; macOS Universal (Apple Silicon + Intel) • AU / VST3 / Standalone</span>
           <span>•</span>
-          <button id="copyShaBtn" class="sha-chip" type="button" title="Click to copy SHA-256">
-            <span>SHA-256:</span>
-            <span id="shaShort">D502FA85...190C372F</span>
+          <button id="copyShaBtn" class="sha-chip" type="button" title="Click to copy Windows ZIP SHA-256">
+            <span>WIN SHA-256:</span>
+            <span id="shaShort">LOADING...</span>
           </button>
         </div>
 
-        <div class="hero-shot" data-lightbox="assets/shots/01_FB_HERO_3Themes_Showcase.png" data-cap="Double Hum v1.0 — 3 Themes (Ivory &amp; Sand / Forest &amp; Brass / Obsidian Dark)">
+        <div class="hero-shot" data-lightbox="assets/shots/01_FB_HERO_3Themes_Showcase.png" data-cap="Double Hum v1.1.0 — 3 Themes (Ivory &amp; Sand / Forest &amp; Brass / Obsidian Dark)">
           <img src="assets/shots/01_FB_HERO_3Themes_Showcase.png" alt="Double Hum 3 Themes Showcase" />
         </div>
 
         <div class="stats-grid">
-          <div class="stat-card"><div class="stat-num">53</div><div class="stat-lbl" data-i18n="st_amps">หัวแอมป์กีตาร์/เบส</div></div>
-          <div class="stat-card"><div class="stat-num">27</div><div class="stat-lbl" data-i18n="st_drives">ก้อนเสียงแตก 4x OS</div></div>
-          <div class="stat-card"><div class="stat-num">400</div><div class="stat-lbl" data-i18n="st_scenes">โทนพร้อมเล่น (40×10)</div></div>
-          <div class="stat-card"><div class="stat-num">100</div><div class="stat-lbl" data-i18n="st_irs">ช่องคลัง Custom IR</div></div>
-          <div class="stat-card"><div class="stat-num">3</div><div class="stat-lbl" data-i18n="st_wah">Wah + MIDI CC 11</div></div>
+          <div class="stat-card"><div class="stat-num">.nam</div><div class="stat-lbl" data-i18n="st_nam">Neural Amp Modeler</div></div>
+          <div class="stat-card"><div class="stat-num">53</div><div class="stat-lbl" data-i18n="st_amps">หัวแอมป์ + SIC</div></div>
+          <div class="stat-card"><div class="stat-num">Dual</div><div class="stat-lbl" data-i18n="st_dualir">Dual-IR Blender</div></div>
+          <div class="stat-card"><div class="stat-num">Cloud</div><div class="stat-lbl" data-i18n="st_cloud">พรีเซตแยกแนวเพลง</div></div>
+          <div class="stat-card"><div class="stat-num">Win/Mac</div><div class="stat-lbl" data-i18n="st_os">AU / VST3 / App</div></div>
           <div class="stat-card"><div class="stat-num">Free</div><div class="stat-lbl" data-i18n="st_free">ใช้งานฟรีตลอดชีพ</div></div>
         </div>
       </div>
@@ -84,42 +86,64 @@
     <section id="features" class="section">
       <div class="container">
         <div class="section-head">
-          <div class="kicker">CLEAN-ROOM STUDIO DSP</div>
+          <div class="kicker">WHAT'S NEW IN v1.1.0 • STUDIO DSP</div>
           <h2 data-i18n="feat_heading">ครบทุกเครื่องมือสำหรับซ้อม อัดเสียง และเล่นสด</h2>
-          <p data-i18n="feat_sub">ออกแบบและพัฒนา DSP เองทั้งหมด พร้อมลูกบิดเฉพาะรุ่น เสียงพุ่ง ไดนามิกตอบสนองน้ำหนักมือ</p>
+          <p data-i18n="feat_sub">อัปเกรดใหญ่ v1.1.0 — โหลดไฟล์ .nam, Dual-IR Blender, ฟีลลิ่งหลอด Power Amp + Speaker Impedance Curve, แชร์พรีเซต Cloud และรองรับ macOS!</p>
         </div>
 
         <div class="features-grid">
           <article class="feat-card">
-            <span class="feat-tag">53 AMPS • 27 DRIVES</span>
-            <h3 data-i18n="f1_t">หัวแอมป์ 53 รุ่น &amp; เสียงแตก 4x OS</h3>
-            <p data-i18n="f1_d">ครอบคลุมตั้งแต่คลีนใส บลูส์ ครันช์ Brit 800 '81 ไปจนถึงไฮเกนเมทัล เจ็นต์ และแอมป์เบส 10 รุ่น พร้อม 27 ก้อนโอเวอร์ไดรฟ์/ฟัซ (รวม Golden Horseman และ PG-Fourteen FET Drive)</p>
+            <span class="feat-tag">NEW • NEURAL AMP MODELER</span>
+            <h3 data-i18n="f1_t">รองรับไฟล์ .nam เต็มรูปแบบ (NAM Core)</h3>
+            <p data-i18n="f1_d">โหลดโมเดลแอมป์และเอฟเฟกต์ไฟล์ .nam จาก Tone3000 ได้โดยตรง (WaveNet / A2 / LSTM / ConvNet) พร้อมปรับ Input/Output dB, EQ 3 ย่าน และ Auto-Normalize ความดัง -18 dB อัตโนมัติ</p>
           </article>
           <article class="feat-card">
-            <span class="feat-tag">40 PRESETS × 10 SCENES</span>
-            <h3 data-i18n="f2_t">40 พรีเซตสากล/ไทย • 400 Scene</h3>
-            <p data-i18n="f2_d">20 พรีเซตแนวสากล + 20 พรีเซตแนวร็อก/ป็อปไทย แต่ละพรีเซตแบ่ง 10 Scene (S1–S10) ตามอารมณ์เพลง สลับท่อนคลีน ริฟฟ์ โซโล่ และ Wah ได้ทันทีไร้รอยต่อ</p>
+            <span class="feat-tag">NEW • POWER AMP + SIC</span>
+            <h3 data-i18n="f2_t">ฟีลลิ่งแอมป์แท้ (Power Amp + Impedance Curve)</h3>
+            <p data-i18n="f2_d">อัปเกรด 53 หัวแอมป์ในตัวด้วยระบบ Power-Supply Rail Sag, หม้อแปลงเอาต์พุตอุ่นๆ และ Speaker Impedance Curve (แรงสะท้อนตู้ลำโพง + ความเหนี่ยวนำวอยซ์คอยล์) ให้ฟีลดีดเด้งสู้มือเหมือนตู้จริง</p>
           </article>
           <article class="feat-card">
-            <span class="feat-tag">PARALLEL A/B • 100 IR BANK</span>
-            <h3 data-i18n="f3_t">Parallel Split A/B &amp; คลัง IR 100 ช่อง</h3>
-            <p data-i18n="f3_d">วางบล็อกอิสระ 12 ช่อง แยกสายขนานมิกซ์แอมป์คู่หรือตู้ลำโพงคู่ L/R ได้ มี 24 ตู้ลำโพง + 14 ไมค์สตูดิโอ (มิกซ์ 2 ไมค์/กลับเฟส) และโหลดไฟล์ .wav IR เก็บได้ถึง 100 ช่อง</p>
+            <span class="feat-tag">NEW • DUAL-IR BLENDER</span>
+            <h3 data-i18n="f3_t">Dual-IR Blender + Parallel Split A/B</h3>
+            <p data-i18n="f3_d">มิกซ์ไฟล์ .wav Custom IR พร้อมกัน 2 ตู้ (IR A + IR B) ปรับอัตราส่วน Blend, ตั้งหน่วงเฟสเวลา 0.0–2.0 ms และกลับเฟส IR B ได้ พร้อมคลังเก็บ IR 100 ช่องและ 24 ตู้ลำโพงในตัว</p>
           </article>
           <article class="feat-card">
-            <span class="feat-tag">WAH • MIDI • EXPRESSION</span>
-            <h3 data-i18n="f4_t">3 ก้อน Wah + คุม MIDI / คีย์บอร์ด</h3>
-            <p data-i18n="f4_d">Cry-Vintage 95, Clyde McCoy 67 และ Bad-Horsie Modern รองรับแป้น MIDI Expression Pedal ต่อเนื่อง (CC 0–127), Auto-Engage, กลับด้าน Heel/Toe และโหมด Auto-Rock</p>
+            <span class="feat-tag">NEW • CLOUD &amp; .DHPRESET PACK</span>
+            <h3 data-i18n="f4_t">แชร์พรีเซตแพ็กเดียว .dhpreset &amp; Cloud Presets</h3>
+            <p data-i18n="f4_d">บันทึกทุกอย่างรวมทั้ง 10 Scenes + ไฟล์ .wav IR A/B + ไฟล์ .nam ไว้ในไฟล์ .dhpreset เดียวส่งให้เพื่อนเปิดเล่นได้เลย พร้อมแท็บ Cloud ในโปรแกรมให้ค้นหาพรีเซตแยกตาม Genre (Rock, Metal, Thai Pop/Rock ฯลฯ)</p>
           </article>
           <article class="feat-card">
-            <span class="feat-tag">EQ • GATE • MODULATION</span>
-            <h3 data-i18n="f5_t">6 Boutique EQ, 3 Gate &amp; Mod สเตอริโอ</h3>
-            <p data-i18n="f5_d">มีทั้ง 7-Band EQ และ 5 Tone Stack แบบแอมป์/ก้อนบูติก, Dual Envelope Gate (DI Sidechain) ที่ตัดเสียงจี่เงียบสนิทไม่กินหางเสียง พร้อม Chorus / Through-Zero Flanger / 3D Rotary</p>
+            <span class="feat-tag">NEW • MACOS + 6 LANGUAGES</span>
+            <h3 data-i18n="f5_t">รองรับ Windows &amp; macOS + 6 ภาษา + 3 ธีม</h3>
+            <p data-i18n="f5_d">ใช้งานได้ทั้ง Windows 64-bit และ macOS Universal (Apple Silicon M1–M4 &amp; Intel — AU / VST3 / Standalone) พร้อมรีโมตมือถือ Wi-Fi QR, 6 ภาษา (ไทย/EN/ES/PT/DE/FR), โหมดแนวตั้ง และปรับขนาดฟอนต์ถึง 200%</p>
           </article>
           <article class="feat-card">
-            <span class="feat-tag">FFT-YIN TUNER • 3 THEMES</span>
-            <h3 data-i18n="f6_t">จูนเนอร์แม่นยำ + 3 ธีม &amp; ภาษาไทย</h3>
-            <p data-i18n="f6_d">จูนเนอร์ 4096-pt FFT-YIN แม่นยำ +/-0.07 cents พร้อมกราฟคลื่นความถี่สดและโหมด Drop สาย เปลี่ยนได้ 3 ธีมสี (Ivory, Obsidian, Forest &amp; Brass) สลับภาษา ไทย/อังกฤษ ได้ในคลิกเดียว</p>
+            <span class="feat-tag">40 PRESETS × 10 SCENES • WAH • TUNER</span>
+            <h3 data-i18n="f6_t">บอร์ด Shared-Pedalboard 10 Scenes, 3 Wah &amp; จูนเนอร์</h3>
+            <p data-i18n="f6_d">40 พรีเซตสากล/ไทย 10 Scenes แบบบอร์ดก้อนจริง (ปรับค่าแล้วตามทุกซีน สลับแค่เปิด/ปิดก้อน), 27 เสียงแตก 4x OS, 3 Wah รองรับ MIDI CC 11, ล็อก Master Volume กันหูแตก และจูนเนอร์ FFT-YIN แม่นยำ +/-0.07 cents</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cloud" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">COMMUNITY TONE EXCHANGE • .DHPRESET</div>
+          <h2 data-i18n="cloud_heading">Cloud Presets — แชร์และโหลดโทนแยกตามแนวเพลง</h2>
+          <p data-i18n="cloud_sub">คลิกดาวน์โหลดไฟล์ .dhpreset ไปเปิดใน Double Hum (หรือโหลดตรงจากแท็บ Cloud ในโปรแกรมได้เลย!) แพ็กเดียวครบทั้งแอมป์ เอฟเฟกต์ 10 Scenes และ IR/.nam</p>
+        </div>
+
+        <div class="cloud-toolbar">
+          <div id="cloudGenrePills" class="genre-pills"></div>
+          <div class="cloud-search">
+            <input id="cloudSearchInput" type="search" placeholder="Search tone, author, amp..." />
+            <a id="cloudUploadBtn" href="https://github.com/jamezwhisky/double-hum/issues/new?labels=cloud-preset&title=%5BCloud+Preset%5D%5BRock%5D+My+Tone+Name" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_share_preset">+ แชร์พรีเซตของคุณ</a>
+          </div>
+        </div>
+
+        <div id="cloudGrid" class="cloud-grid">
+          <div class="panel" style="grid-column: 1 / -1; text-align:center; color:var(--sand);">Loading Cloud Presets...</div>
         </div>
       </div>
     </section>
@@ -155,7 +179,7 @@
           </figure>
           <figure class="shot-item" data-lightbox="assets/shots/07_FB_ForestBrass_Split_IR.png" data-cap="Forest &amp; Brass — Parallel Split A/B &amp; 100 Custom IR Bank">
             <img src="assets/shots/07_FB_ForestBrass_Split_IR.png" alt="Forest and Brass Split A/B" loading="lazy" />
-            <figcaption class="shot-cap" data-i18n="g6">ธีม Forest &amp; Brass • Parallel Split A/B แยกตู้คู่ + คลัง Custom IR 100 ช่อง</figcaption>
+            <figcaption class="shot-cap" data-i18n="g6">ธีม Forest &amp; Brass • Parallel Split A/B แยกตู้คู่ + Dual-IR Blender &amp; คลัง Custom IR 100 ช่อง</figcaption>
           </figure>
         </div>
       </div>
@@ -164,31 +188,31 @@
     <section id="install" class="section">
       <div class="container">
         <div class="section-head">
-          <div class="kicker">QUICK START</div>
+          <div class="kicker">QUICK START • WINDOWS &amp; MACOS</div>
           <h2 data-i18n="inst_heading">วิธีติดตั้ง &amp; คีย์ลัดเริ่มต้น</h2>
-          <p data-i18n="inst_sub">คอมไพล์แบบ Static Runtime ไม่ต้องติดตั้ง VC++ Redistributable เพิ่ม</p>
+          <p data-i18n="inst_sub">Windows คอมไพล์แบบ Static Runtime ไม่ต้องลง VC++ เพิ่ม • macOS Universal รองรับทั้งชิป Apple Silicon (M1–M4) และ Intel</p>
         </div>
 
         <div class="two-col">
           <div class="panel">
-            <h3 data-i18n="inst_title">ติดตั้งง่ายใน 3 ขั้นตอน</h3>
+            <h3 data-i18n="inst_title">ติดตั้งง่ายทั้ง Windows &amp; macOS</h3>
             <ol class="step-list">
               <li>
                 <span class="step-num">1</span>
-                <div data-i18n="step1"><strong>Standalone (เล่นเดี่ยว):</strong> แตกไฟล์ <span class="code-pill">DoubleHum_v1.0.1_Win64.zip</span> แล้วดับเบิลคลิก <span class="code-pill">Double Hum.exe</span> ได้ทันที</div>
+                <div data-i18n="step1"><strong>Windows (Standalone &amp; VST3):</strong> แตกไฟล์ <span class="code-pill">DoubleHum_v1.1.0_Win64.zip</span> แล้วเปิด <span class="code-pill">Double Hum.exe</span> ได้ทันที (สำหรับ DAW ให้คัดลอก <span class="code-pill">Double Hum.vst3</span> ไปที่ <span class="code-pill">C:\Program Files\Common Files\VST3\</span>)</div>
               </li>
               <li>
                 <span class="step-num">2</span>
-                <div data-i18n="step2"><strong>VST3 Plugin (ใน DAW):</strong> คัดลอกทั้งโฟลเดอร์ <span class="code-pill">Double Hum.vst3</span> ไปวางที่ <span class="code-pill">C:\Program Files\Common Files\VST3\</span> แล้วกด Rescan ใน DAW</div>
+                <div data-i18n="step2"><strong>macOS Universal (AU / VST3 / App):</strong> แตกไฟล์ <span class="code-pill">DoubleHum_v1.1.0_macOS_Universal.zip</span> ย้าย <span class="code-pill">Double Hum.app</span> ไป Applications, <span class="code-pill">Double Hum.component</span> ไป <span class="code-pill">~/Library/Audio/Plug-Ins/Components/</span> และ <span class="code-pill">Double Hum.vst3</span> ไป <span class="code-pill">~/Library/Audio/Plug-Ins/VST3/</span></div>
               </li>
               <li>
                 <span class="step-num">3</span>
-                <div data-i18n="step3"><strong>ตั้งค่าเสียง:</strong> กดปุ่ม <span class="code-pill">AUDIO / ASIO</span> มุมขวาบน เลือกไดรเวอร์ ASIO ของ Audio Interface (หรือ Windows Audio WASAPI)</div>
+                <div data-i18n="step3"><strong>ตั้งค่าเสียง &amp; อัปเดต:</strong> กดปุ่ม <span class="code-pill">AUDIO / ASIO</span> มุมขวาบนเพื่อเลือก ASIO / CoreAudio และสามารถกดอัปเดตอัตโนมัติในหน้า <span class="code-pill">Options</span> ได้ตลอดเวลา</div>
               </li>
             </ol>
 
             <div class="alert-box" data-i18n="smartscreen_note">
-              <strong>หาก Windows ขึ้นจอฟ้า SmartScreen ("Windows protected your PC"):</strong> เนื่องจากเป็นแอปอิสระแจกฟรีที่ยังไม่ได้ซื้อใบรับรอง Code Signing เชิงพาณิชย์ ให้กด <strong>More info → Run anyway</strong> และสามารถเช็กค่า SHA-256 ด้านบนเพื่อยืนยันความถูกต้องของไฟล์ได้ครับ
+              <strong>หมายเหตุ Windows SmartScreen / macOS Gatekeeper:</strong> เนื่องจากเป็นซอฟต์แวร์อิสระแจกฟรีที่ไม่ได้เซ็นใบรับรองเชิงพาณิชย์ บน Windows กด <strong>More info → Run anyway</strong> • บน macOS คลิกขวาที่แอปแล้วเลือก <strong>Open</strong> (หรือรัน <span class="code-pill">xattr -cr "Double Hum.app"</span> ใน Terminal)
             </div>
           </div>
 
@@ -219,7 +243,7 @@
             <div class="eyebrow" data-i18n="don_eyebrow">100% FREE • OPTIONAL DONATIONWARE</div>
             <h2 style="font-family:'DHDisplayTH',serif; font-size:30px; margin-bottom:10px;" data-i18n="don_title">ถูกใจ Double Hum? สนับสนุนค่าโซดาให้นักพัฒนาได้ครับ</h2>
             <p style="color:var(--sand); font-size:15px; margin-bottom:18px;" data-i18n="don_desc">
-              โปรแกรมนี้แจกให้ใช้งานฟรีเต็มรูปแบบ ไม่มีล็อกฟีเจอร์ ไม่มีวันหมดอายุ หากช่วยให้ซ้อมหรือทำเพลงสนุกขึ้น สามารถสแกน PromptPay QR ข้างๆ เพื่อเป็นกำลังใจในการพัฒนาเวอร์ชันต่อไปได้เลยครับ (ไม่บังคับ ขอบคุณมากๆ ครับ!)
+              โปรแกรมนี้แจกให้ใช้งานฟรีเต็มรูปแบบ ไม่มีล็อกฟีเจอร์ ไม่มีวันหมดอายุ หากช่วยให้ซ้อมหรือทำเพลงสนุกขึ้น สามารถสนับสนุนผ่าน Gumroad (บัตรเครดิต/PayPal) หรือสแกน PromptPay QR ข้างๆ เพื่อเป็นกำลังใจในการพัฒนาเวอร์ชันต่อไปได้เลยครับ (ไม่บังคับ ขอบคุณมากๆ ครับ!)
             </p>
             <div style="display:flex; flex-wrap:wrap; gap:10px;">
               <a id="gumroadDonateBtn" href="https://whiskerjamez.gumroad.com/l/eugiaw" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="btn_gumroad">สนับสนุนผ่าน Gumroad (บัตร / PayPal)</a>
@@ -239,8 +263,8 @@
 
   <footer>
     <div class="container">
-      <p><strong>Double Hum Audio</strong> • v1.0.1 Donationware • Copyright &copy; 2026 Double Hum Audio. All rights reserved.</p>
-      <p>Built with JUCE. VST and ASIO are trademarks of Steinberg Media Technologies GmbH. Display typography: Cormorant Garamond, Noto Serif Thai &amp; Noto Sans Thai (SIL OFL 1.1).</p>
+      <p><strong>Double Hum Audio</strong> • v1.1.0 Donationware • Copyright &copy; 2026 Double Hum Audio. All rights reserved.</p>
+      <p>Built with JUCE &amp; NeuralAmpModelerCore (MIT). VST and ASIO are trademarks of Steinberg Media Technologies GmbH. Display typography: Cormorant Garamond, Noto Serif Thai &amp; Noto Sans Thai (SIL OFL 1.1).</p>
       <p data-i18n="footer_disc">Double Hum เป็นซอฟต์แวร์อิสระที่พัฒนาขึ้นใหม่ทั้งหมด ไม่มีความเกี่ยวข้องหรือได้รับการรับรองจากผู้ผลิตฮาร์ดแวร์รายอื่นใด</p>
     </div>
   </footer>
