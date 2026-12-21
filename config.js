@@ -4,12 +4,12 @@
 window.DOUBLE_HUM_CONFIG = {
   version: "v1.3.0",
   fileName: "DoubleHum_v1.3.0_Win64.zip",
-  fileSize: "21.0 MB",
+  fileSize: "21.3 MB",
   macFileName: "DoubleHum_v1.3.0_macOS_Universal.zip",
-  macFileSize: "49.7 MB",
+  macFileSize: "50.8 MB",
   platform: "Windows 10/11 (64-bit) & macOS Universal (Apple Silicon + Intel) • AU / VST3 / Standalone",
-  sha256: "E4DD37CBBAB2F04C8BE2B987CE9B01730F3C8EFB69D635C837BB4D6FCE76822C",
-  macSha256: "4CFEA995ADA0CE8C99505C115340AB7B67AAA9751F767422D4BE8D094371CA12",
+  sha256: "2DFAA5DA8FFA6813744A5482163FF94242506C47E3F7F8E3AB2DBFD81F6EBACD",
+  macSha256: "C3F82D8AF923357E11B5D1DC0D2C8C31B2FFBD63F57370D548418CF66C0722FA",
 
   // 1. Live Cloud Presets Backend (Vercel Serverless + Vercel Blob, Zero Login!)
   cloudApiUrl: "https://double-hum-cloud.vercel.app/api/presets",
